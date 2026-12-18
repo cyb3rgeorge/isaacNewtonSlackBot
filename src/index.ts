@@ -67,12 +67,12 @@ const lookup: Record<string, string> = {
     });
 
     // Calculus
-    app.message(/\b(calculus)\b/i, async ({ context, say }) => {
+    app.message(/^(calculus)/i, async ({ context, say }) => {
         await say("NO, I INVENTED CALCULUS! NOT LEIBNIZ!!!");
     });
 
     // Vulcan salute
-    app.message(/\b(vulcan|spock|trek|live long|prosper|:spock-hand:)\b/i, async ({ message, client }) => {
+    app.message(/^(vulcan|spock|trek|live long|prosper|:spock-hand:)/i, async ({ message, client }) => {
         if (message.subtype !== undefined) return;
 
         await client.reactions.add({
