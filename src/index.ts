@@ -25,6 +25,8 @@ const lookup: Record<string, string> = {
     'afk': 'away from keyboard',
     'lgtm': 'looks good to me',
     'sm': 'so much',
+    'lol': 'laugh(ing) out loud',
+    'tf': 'the f--k',
 
     'f': 'F = ma',
     'v': 'v = u + at',
@@ -57,22 +59,27 @@ const lookup: Record<string, string> = {
     });
 
     // Hello
-    app.message(/^(hi|hello|hey)/i, async ({ say }) => {
+    app.message(/\b(hi|hello|hey)\b/i, async ({ say }) => {
         await say(`hello everyone`);
     });
 
     // lmao
-    app.message(/^(67|69|420)/i, async ({ context, say }) => {
+    app.message(/\b(67|69|420)\b/i, async ({ context, say }) => {
         await say(`${context.matches[0]}? lmao`);
     });
 
     // Calculus
-    app.message(/^(calculus)/i, async ({ context, say }) => {
+    app.message(/\b(calculus)\b/i, async ({ context, say }) => {
         await say("NO, I INVENTED CALCULUS! NOT LEIBNIZ!!!");
     });
 
+    // Hate
+    app.message(/\b(hate)\b/i, async ({ context, say }) => {
+        await say("hate is a strong word... let's say 'dislike'...");
+    });
+
     // Vulcan salute
-    app.message(/^(vulcan|spock|trek|live long|prosper|:spock-hand:)/i, async ({ message, client }) => {
+    app.message(/\b(vulcan|spock|trek|live long|prosper|\b:spock-hand:)/i, async ({ message, client }) => {
         if (message.subtype !== undefined) return;
 
         await client.reactions.add({
