@@ -34,7 +34,7 @@ Try:
 6. Saying 'F', 'v', 'W', or 'P'
 7. Saying spaceflight terminology ('KSC', 'F9', 'RTLS', etc)
 8. Saying 'calculus'
-9. Saying a funny number (67, 69, 420)
-10. Saying 'orz'
-11. Saying 'hate'
+9. Saying a funny number ('67', '69', '420')
+10. Saying 'hate'
+11. Saying 'orz'
 12. Saying a Star Trek reference ('live long and prosper', etc) (idk i'm a larper)
