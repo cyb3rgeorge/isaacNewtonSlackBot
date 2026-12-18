@@ -1,17 +1,14 @@
 {
-  "name": "bot",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
     "@slack/bolt": "^5.2.1",
     "dotenv": "^18.0.10"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
@@ -22,5 +19,6 @@
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0"
-  }
+  },
+  "type": "module"
 }
