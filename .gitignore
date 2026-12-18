@@ -1,4 +1,5 @@
 .DS_Store
+.wakatime-project
 
 logs
 *.log
