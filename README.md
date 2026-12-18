@@ -15,7 +15,7 @@ We reassembled Sir Isaac Newton's brain and extracted his consciousness, combine
 
 Fun features by saying: 
 1. '/whisper [question]'
-2. Hello/Hi/Hey
+2. 'Hello'/'Hi'/'Hey'
 3. 'Calculus'
 4. A funny number ('67', 69', '420')
 5. A Star Trek reference
