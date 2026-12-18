@@ -1,8 +1,18 @@
 # Isaac Newton Slack Bot
 
-We reassembled Sir Isaac Newton's brain and extracted his consciousness, combined it with George's, then kinda lobotomised it.
+We reassembled Sir Isaac Newton's brain and extracted his consciousness, combined it with George's, then kinda lobotomised it. /s
 
 <img width="374" height="124" alt="A screenshot of Isaac Newton in action." src="https://github.com/user-attachments/assets/a728356c-5018-429b-8f3a-7a121ea35b69" />
+
+\
+Made for Hack Club Advent!
+
+To make it, I
+1. followed the tutorial from Day 4 of Hack Club Advent,
+2. thought about features,
+3. implemented them after too many lookups,
+4. trial and error,
+5. and release!
 
 ## Features
 | Function | Input |
@@ -38,3 +48,5 @@ Try:
 10. Saying 'hate'
 11. Saying 'orz'
 12. Saying a Star Trek reference ('live long and prosper', etc) (idk i'm a larper)
+
+Hosted on Hack Club's Nest!
